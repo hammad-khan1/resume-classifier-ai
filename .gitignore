@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+venv/
+env/
+*.egg-info/
+
+# Trained model artifacts (regenerate with `python -m src.train`)
+models/*.pkl
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS / editor junk
+.DS_Store
+.vscode/
+.idea/
+
+# Data (large file - keep out of git, download from Kaggle instead)
+# data/Resume.csv
